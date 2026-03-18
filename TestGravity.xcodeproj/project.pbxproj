@@ -6,14 +6,23 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		4A3E64332F6B3F690000E826 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 4A3E642E2F6B3F690000E826 /* Main.storyboard */; };
+		4A3E64352F6B3F690000E826 /* GameViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A3E642A2F6B3F690000E826 /* GameViewController.swift */; };
+		4A3E643A2F6B40190000E826 /* Scene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A3E64392F6B40190000E826 /* Scene.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		4A3E64112F6B3F3F0000E826 /* TestGravity.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TestGravity.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4A3E642A2F6B3F690000E826 /* GameViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameViewController.swift; sourceTree = "<group>"; };
+		4A3E642D2F6B3F690000E826 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		4A3E64392F6B40190000E826 /* Scene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Scene.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		4A3E64132F6B3F3F0000E826 /* TestGravity */ = {
+		4A3E64362F6B3F940000E826 /* Supporting Files */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = TestGravity;
+			path = "Supporting Files";
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -32,7 +41,7 @@
 		4A3E64082F6B3F3F0000E826 = {
 			isa = PBXGroup;
 			children = (
-				4A3E64132F6B3F3F0000E826 /* TestGravity */,
+				4A3E642F2F6B3F690000E826 /* TestGravity */,
 				4A3E64122F6B3F3F0000E826 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +52,17 @@
 				4A3E64112F6B3F3F0000E826 /* TestGravity.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		4A3E642F2F6B3F690000E826 /* TestGravity */ = {
+			isa = PBXGroup;
+			children = (
+				4A3E642E2F6B3F690000E826 /* Main.storyboard */,
+				4A3E642A2F6B3F690000E826 /* GameViewController.swift */,
+				4A3E64392F6B40190000E826 /* Scene.swift */,
+				4A3E64362F6B3F940000E826 /* Supporting Files */,
+			);
+			path = TestGravity;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -61,7 +81,7 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				4A3E64132F6B3F3F0000E826 /* TestGravity */,
+				4A3E64362F6B3F940000E826 /* Supporting Files */,
 			);
 			name = TestGravity;
 			packageProductDependencies = (
@@ -109,6 +129,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				4A3E64332F6B3F690000E826 /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,10 +140,23 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				4A3E64352F6B3F690000E826 /* GameViewController.swift in Sources */,
+				4A3E643A2F6B40190000E826 /* Scene.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		4A3E642E2F6B3F690000E826 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				4A3E642D2F6B3F690000E826 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
 		4A3E64222F6B3F400000E826 /* Debug */ = {
@@ -258,6 +292,7 @@
 				INFOPLIST_KEY_UIStatusBarHidden = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -289,6 +324,7 @@
 				INFOPLIST_KEY_UIStatusBarHidden = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
