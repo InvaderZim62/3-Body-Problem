@@ -57,10 +57,8 @@ class GameViewController: UIViewController {
         sphere.firstMaterial?.diffuse.contents = color
         
         let sphereNode = SCNNode(geometry: sphere)
-        sphereNode.position = SCNVector3(0, 0, 0)
         sphereNode.physicsBody = SCNPhysicsBody(type: .dynamic, shape: nil)
         sphereNode.physicsBody?.isAffectedByGravity = false
-        sphereNode.physicsBody?.velocity = SCNVector3(0, -0.5, 0)  // initial velocity
         sphereNode.physicsBody?.damping = 0  // no drag
 
         sphereNode.physicsField = .radialGravity()
