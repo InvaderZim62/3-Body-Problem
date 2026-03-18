@@ -20,17 +20,17 @@ class GameViewController: UIViewController {
         
         let sphereNode1 = createSphereNode(color: .red)
         sphereNode1.position = SCNVector3(-1, 1, 0)
-        sphereNode1.physicsBody?.velocity = SCNVector3(0.5, 0, 0)
+        sphereNode1.physicsBody?.velocity = SCNVector3(0.34, 0, 0)
         scnScene.rootNode.addChildNode(sphereNode1)
 
         let sphereNode2 = createSphereNode(color: .green)
         sphereNode2.position = SCNVector3(1, 0, 0)
-        sphereNode2.physicsBody?.velocity = SCNVector3(0, -0.5, 0)
+        sphereNode2.physicsBody?.velocity = SCNVector3(-0.16, -0.5, 0.5)
         scnScene.rootNode.addChildNode(sphereNode2)
         
         let sphereNode3 = createSphereNode(color: .blue)
         sphereNode3.position = SCNVector3(-1, -1, 0)
-        sphereNode3.physicsBody?.velocity = SCNVector3(0, 0.5, 0)
+        sphereNode3.physicsBody?.velocity = SCNVector3(-0.16, 0.5, -0.5)
         scnScene.rootNode.addChildNode(sphereNode3)
     }
     
@@ -43,7 +43,7 @@ class GameViewController: UIViewController {
         
         let cameraNode = SCNNode()
         cameraNode.camera = SCNCamera()
-        cameraNode.position = SCNVector3(0, 0, 12)
+        cameraNode.position = SCNVector3(0, 0, 10)
         scnScene.rootNode.addChildNode(cameraNode)
     }
     
