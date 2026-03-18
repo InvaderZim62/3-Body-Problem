@@ -4,6 +4,10 @@
 //
 //  Created by Phil Stern on 3/18/26.
 //
+//  Note: Added SceneDelegate and associated key to Info.plist to get rid of warning:
+//        'UIScene' lifecycle will soon be required. Failure to adopt will result in an assert in the future.
+//        (see SceneKit notes)
+//
 
 import UIKit
 import QuartzCore
