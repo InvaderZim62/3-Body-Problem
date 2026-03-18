@@ -9,41 +9,48 @@ import UIKit
 import QuartzCore
 import SceneKit
 
-struct Constant {
-    static let nominalCameraDistance: Float = 12
-}
-
 class GameViewController: UIViewController {
 
-    lazy var scene = Scene(view: view)
-
-    override func viewDidLoad() {
-        super.viewDidLoad()
-    }
+    let scnScene = SCNScene()
 
     override func viewDidAppear(_ animated: Bool) {
         super.viewDidAppear(animated)
         
-        let sphereNode1 = createSphereNode()
+        setupScene()
+        
+        let sphereNode1 = createSphereNode(color: .red)
         sphereNode1.position = SCNVector3(-1, 1, 0)
         sphereNode1.physicsBody?.velocity = SCNVector3(0.5, 0, 0)
-        scene.scnScene.rootNode.addChildNode(sphereNode1)
+        scnScene.rootNode.addChildNode(sphereNode1)
 
-        let sphereNode2 = createSphereNode()
+        let sphereNode2 = createSphereNode(color: .green)
         sphereNode2.position = SCNVector3(1, 0, 0)
         sphereNode2.physicsBody?.velocity = SCNVector3(0, -0.5, 0)
-        scene.scnScene.rootNode.addChildNode(sphereNode2)
+        scnScene.rootNode.addChildNode(sphereNode2)
         
-        let sphereNode3 = createSphereNode()
+        let sphereNode3 = createSphereNode(color: .blue)
         sphereNode3.position = SCNVector3(-1, -1, 0)
         sphereNode3.physicsBody?.velocity = SCNVector3(0, 0.5, 0)
-        scene.scnScene.rootNode.addChildNode(sphereNode3)
+        scnScene.rootNode.addChildNode(sphereNode3)
+    }
+    
+    private func setupScene() {
+        if let scnView = view as? SCNView {
+            scnView.allowsCameraControl = true
+            scnView.autoenablesDefaultLighting = true
+            scnView.scene = scnScene
+        }
+        
+        let cameraNode = SCNNode()
+        cameraNode.camera = SCNCamera()
+        cameraNode.position = SCNVector3(0, 0, 12)
+        scnScene.rootNode.addChildNode(cameraNode)
     }
     
     // sphere node with radial gravity field and no drag
-    private func createSphereNode() -> SCNNode {
+    private func createSphereNode(color: UIColor) -> SCNNode {
         let sphere = SCNSphere(radius: 0.1)
-        sphere.firstMaterial?.diffuse.contents = UIColor.red
+        sphere.firstMaterial?.diffuse.contents = color
         
         let sphereNode = SCNNode(geometry: sphere)
         sphereNode.position = SCNVector3(0, 0, 0)

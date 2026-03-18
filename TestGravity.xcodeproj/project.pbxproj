@@ -9,14 +9,12 @@
 /* Begin PBXBuildFile section */
 		4A3E64332F6B3F690000E826 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 4A3E642E2F6B3F690000E826 /* Main.storyboard */; };
 		4A3E64352F6B3F690000E826 /* GameViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A3E642A2F6B3F690000E826 /* GameViewController.swift */; };
-		4A3E643A2F6B40190000E826 /* Scene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A3E64392F6B40190000E826 /* Scene.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		4A3E64112F6B3F3F0000E826 /* TestGravity.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TestGravity.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		4A3E642A2F6B3F690000E826 /* GameViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameViewController.swift; sourceTree = "<group>"; };
 		4A3E642D2F6B3F690000E826 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
-		4A3E64392F6B40190000E826 /* Scene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Scene.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -59,7 +57,6 @@
 			children = (
 				4A3E642E2F6B3F690000E826 /* Main.storyboard */,
 				4A3E642A2F6B3F690000E826 /* GameViewController.swift */,
-				4A3E64392F6B40190000E826 /* Scene.swift */,
 				4A3E64362F6B3F940000E826 /* Supporting Files */,
 			);
 			path = TestGravity;
@@ -141,7 +138,6 @@
 			buildActionMask = 2147483647;
 			files = (
 				4A3E64352F6B3F690000E826 /* GameViewController.swift in Sources */,
-				4A3E643A2F6B40190000E826 /* Scene.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
