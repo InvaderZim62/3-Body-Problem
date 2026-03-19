@@ -10,7 +10,8 @@
 //
 //  This runs in the Simulator, but not on a real device.  The spheres briefly appear, then disappear.
 //  I think they fly off the screen.  The spheres stay if I don't add a radialGravity physics field, or
-//  if I set the strength to zero.  Other physics fields (ex. vortex) work on a real device.
+//  if I set the strength close to zero (0.0000001), but that turns off the field.  Other physics
+//  fields (ex. vortex) work on a real device.
 //  I tried it on:
 //  - iPhone 16e iOS 26.3.1
 //  - iPhone 8   iOS 16.7.11
@@ -50,6 +51,16 @@ class GameViewController: UIViewController {
         sphereNode3.position = SCNVector3(-1, -1, 0)
         sphereNode3.physicsBody?.velocity = SCNVector3(-0.16, 0.5, -0.5)
         scnScene.rootNode.addChildNode(sphereNode3)
+        
+        // provide a plane/floor for context
+        let plane = SCNPlane(width: 4, height: 4)
+        plane.materials.first?.diffuse.contents = UIColor.black.withAlphaComponent(0.2)
+        let planeNode = SCNNode(geometry: plane)
+        planeNode.transform = SCNMatrix4Rotate(planeNode.transform, -.pi / 2, 1, 0, 0)  // rotate before setting position
+        planeNode.position = SCNVector3(0, -3, 0)
+        planeNode.physicsBody = SCNPhysicsBody(type: .static, shape: nil)
+        planeNode.physicsBody?.mass = 0
+        scnScene.rootNode.addChildNode(planeNode)
     }
     
     private func setupScene() {
